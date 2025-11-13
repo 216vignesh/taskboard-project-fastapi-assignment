@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+motor
+pydantic
+pymongo
+punq
+python-dotenv
+pydantic-settings
+httpx
